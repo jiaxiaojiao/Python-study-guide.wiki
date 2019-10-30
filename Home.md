@@ -29,4 +29,4 @@ www.python.org
     
     都已经自动添加上了，不需要手动添加了。
 
-![环境变量](https://github.com/jiaxiaojiao/Python-study-guide/blob/master/images/windows-path.png)
+![环境变量](images/windows-path.png)
