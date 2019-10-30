@@ -29,4 +29,3 @@ www.python.org
     
     都已经自动添加上了，不需要手动添加了。
 
-![环境变量](images/windows-path.png)
